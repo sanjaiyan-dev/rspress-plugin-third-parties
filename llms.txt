@@ -1,6 +1,6 @@
 # Rspress Third Parties Demo
 
-> Live interactive playground for rspress-plugin-third-parties
+> Stop letting GA4, GTM & YouTube embeds tank your Lighthouse score. Zero main-thread blocking, zero-layout-shift embeds for Rspress, built for React 19.
 
 ## Others
 

@@ -217,7 +217,7 @@ export default defineConfig({
 ### `<Script />`
 
 
-[Source Code](https://github.com/sanjaiyan-dev/rspress-plugin-third-parties/blob/main/src/components/Script.tsx)
+[Source Code](https://github.com/rstackjs/rspress-plugins/blob/main/packages/rspress-plugin-third-parties/src/components/Script.tsx)
 
 The foundation component powering all external integrations. It manages script mounting, deduplication, inline scripts, stylesheet preloading, and lifecycle events (`onLoad`, `onReady`, `onError`).
 
@@ -256,7 +256,7 @@ import { Script } from "rspress-plugin-third-parties";
 ### `<YouTubeEmbed />`
 
 
-[Source Code](https://github.com/sanjaiyan-dev/rspress-plugin-third-parties/blob/main/src/components/YouTubeEmbed.tsx)
+[Source Code](https://github.com/rstackjs/rspress-plugins/blob/main/packages/rspress-plugin-third-parties/src/components/YouTubeEmbed.tsx)
 
 Powered by `lite-youtube-embed` under the hood. Renders an ultra-fast visual facade that defers the heavy YouTube player until play is clicked—keeping your main thread pristine and Lighthouse scores flawless.
 
@@ -288,7 +288,7 @@ import { YouTubeEmbed } from "rspress-plugin-third-parties";
 ### `<GoogleMapsEmbed />`
 
 
-[Source Code](https://github.com/sanjaiyan-dev/rspress-plugin-third-parties/blob/main/src/components/GoogleMapsEmbed.tsx)
+[Source Code](https://github.com/rstackjs/rspress-plugins/blob/main/packages/rspress-plugin-third-parties/src/components/GoogleMapsEmbed.tsx)
 
 Provides performance-optimized embeds for Google Maps without blocking the browser during initial navigation.
 
@@ -323,7 +323,7 @@ import { GoogleMapsEmbed } from "rspress-plugin-third-parties";
 ### `<TweetEmbed />`
 
 
-[Source Code](https://github.com/sanjaiyan-dev/rspress-plugin-third-parties/blob/main/src/components/TweetEmbed.tsx)
+[Source Code](https://github.com/rstackjs/rspress-plugins/blob/main/packages/rspress-plugin-third-parties/src/components/TweetEmbed.tsx)
 
 Zero-overhead Twitter/X post embed powered by `react-tweet`. Fetches raw post data and renders lightweight, native React DOM components styled identically to X/Twitter UI without downloading heavy `widgets.js` scripts or layout-shifting IFrames.
 
@@ -360,7 +360,7 @@ import { TweetEmbed } from "rspress-plugin-third-parties";
 ### `<GoogleAnalytics />`
 
 
-[Source Code](https://github.com/sanjaiyan-dev/rspress-plugin-third-parties/blob/main/src/components/GoogleAnalytics/index.tsx)
+[Source Code](https://github.com/rstackjs/rspress-plugins/blob/main/packages/rspress-plugin-third-parties/src/components/GoogleAnalytics/index.tsx)
 
 Explicitly embed Google Analytics 4 (GA4) inside MDX pages or custom layout components.
 
@@ -384,7 +384,7 @@ import { GoogleAnalytics } from "rspress-plugin-third-parties";
 ### `<GoogleTagManager />`
 
 
-[Source Code](https://github.com/sanjaiyan-dev/rspress-plugin-third-parties/blob/main/src/components/GoogleTagManager.tsx)
+[Source Code](https://github.com/rstackjs/rspress-plugins/blob/main/packages/rspress-plugin-third-parties/src/components/GoogleTagManager.tsx)
 
 Integrate Google Tag Manager (GTM) with support for custom domains, authentication, preview environments, and custom initial dataLayer states.
 
