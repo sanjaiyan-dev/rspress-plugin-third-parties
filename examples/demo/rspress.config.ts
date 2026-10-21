@@ -10,6 +10,22 @@ const jsonLd = {
 			"@id":
 				"https://sanjaiyan-dev.github.io/rspress-plugin-third-parties/#software",
 			name: "rspress-plugin-third-parties",
+			featureList: [
+				"Zero Main-Thread Blocking: Defers third-party scripts via requestIdleCallback and lazy loading strategies",
+				"React Compiler Pre-Optimized: Shipped pre-compiled with React 19 auto-memoization at build time",
+				"React 19 Resource Pre-initialization: Native ReactDOM.preinit and ReactDOM.preload SSG integration",
+				"Memory Cache Deduplication: Prevents duplicate script downloads across page transitions using Map/Set singletons",
+				"Zero-Config Global Google Analytics: Auto-injects GA4 across all documentation pages via rspress.config.ts",
+				"Custom Event Tracking: sendGAEvent helper for client-side event dispatching",
+				"<Script /> Component: Fine-grained script strategy engine (afterInteractive, lazyOnload, beforeInteractive)",
+				"<YouTubeEmbed /> Component: Facade-based zero-overhead video embed powered by lite-youtube-embed",
+				"<GoogleMapsEmbed /> Component: Zero-layout-shift responsive map embeds",
+				"<TweetEmbed /> Component: Native React DOM Twitter/X embeds via react-tweet without widgets.js",
+				"<GoogleAnalytics /> Component: MDX-level GA4 integration with dataLayer customization and debugMode",
+				"<GoogleTagManager /> Component: GTM container integration with custom proxy URLs and auth/preview support",
+				"Clean Subpath Architecture: Strict isolation between Node.js build logic and browser client components",
+				"React 18 Graceful Degradation: Dynamic DOM fallback when React 19 resource pre-init APIs are not available",
+			],
 			headline:
 				"High-performance third-party embeds and non-blocking script strategies for Rspress sites",
 			description:
@@ -113,7 +129,7 @@ export default defineConfig({
 	siteOrigin: "https://sanjaiyan-dev.github.io",
 	base: "/rspress-plugin-third-parties/",
 	llms: true,
-	description: "Live interactive playground for rspress-plugin-third-parties",
+	description: "Stop letting GA4, GTM & YouTube embeds tank your Lighthouse score. Zero main-thread blocking, zero-layout-shift embeds for Rspress, built for React 19.",
 	icon: "/rspress-plugin-third-party-icon.png",
 	logo: "/rspress-plugin-third-party-icon.png",
 
@@ -143,7 +159,7 @@ export default defineConfig({
 				icon: "github",
 				mode: "link",
 				content:
-					"https://github.com/sanjaiyan-dev/rspress-plugin-third-parties",
+					"https://github.com/rstackjs/rspress-plugins/tree/main/packages/rspress-plugin-third-parties",
 			},
 			{
 				icon: "npm",

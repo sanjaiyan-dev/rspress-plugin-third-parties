@@ -8,7 +8,7 @@
 		"preview": "rspress preview"
 	},
 	"dependencies": {
-		"@rspress/core": "^2.0.21",
+		"@rspress/core": "^2.0.22",
 		"react": "^19.2.8",
 		"react-dom": "^19.2.8",
 		"rspress-plugin-third-parties": "workspace:*"
