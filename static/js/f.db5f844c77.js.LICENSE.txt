@@ -5,7 +5,7 @@
 
 /*! LICENSE: LlmsViewOptions.js.LICENSE.txt */
 
-/*! medium-zoom 1.1.0 | MIT License | https://github.com/francoischalifour/medium-zoom */
+/*! medium-zoom 1.1.2 | MIT License | https://github.com/francoischalifour/medium-zoom */
 
 /**
  * Copyright (c) Meta Platforms, Inc. and affiliates.

@@ -2,8 +2,10 @@
 
 # `rspress-plugin-third-parties`
 
-
 ![rspress-plugin-third-parties banner](https://sanjaiyan-dev.github.io/rspress-plugin-third-parties/rspress-plugin-third-party-hero.png)
+
+
+
 
 [![npm version](https://img.shields.io/npm/v/rspress-plugin-third-parties.svg?style=for-the-badge\&color=A855F7\&labelColor=1F2937)](https://www.npmjs.com/package/rspress-plugin-third-parties)
 [![npm downloads](https://img.shields.io/npm/dm/rspress-plugin-third-parties.svg?style=for-the-badge\&color=3B82F6\&labelColor=1F2937)](https://www.npmjs.com/package/rspress-plugin-third-parties)
@@ -12,12 +14,13 @@
 [![Rspress](https://img.shields.io/badge/Rspress-Plugin-FF4154?style=for-the-badge\&logo=rspack\&logoColor=white\&labelColor=1F2937)](https://rspress.rs/)
 [![Docs & Demo](https://img.shields.io/badge/Docs_%26_Demo-Explore_Site-34268A?style=for-the-badge\&logo=githubpages\&logoColor=white\&labelColor=0C1D48)](https://sanjaiyan-dev.github.io/rspress-plugin-third-parties)
 
-**High-performance third-party embeds, Google Tag Manager, analytics, and non-blocking script strategies for Rspress sites.
-**
+**High-performance third-party embeds, Google Tag Manager, analytics, and non-blocking script strategies for Rspress sites.**
 
-<a href="https://sanjaiyan-dev.github.io/rspress-plugin-third-parties"><strong>📖 Read the Documentation</strong></a> ·
-<a href="https://sanjaiyan-dev.github.io/rspress-plugin-third-parties/demo"><strong>🚀 View Interactive Demo</strong></a> ·
-<a href="https://www.npmjs.com/package/rspress-plugin-third-parties"><strong>📦 NPM Package</strong></a>
+
+
+[**📖 Read the Documentation**](https://sanjaiyan-dev.github.io/rspress-plugin-third-parties) ·
+[**🚀 View Interactive Demo**](https://sanjaiyan-dev.github.io/rspress-plugin-third-parties/demo) ·
+[**📦 NPM Package**](https://www.npmjs.com/package/rspress-plugin-third-parties)
 
 
 
@@ -56,7 +59,7 @@ External embeds (like YouTube, Google Maps, and Twitter/X posts) and script tags
 
 ***
 
-## 📦 Installation
+## 📦 Installation \{#installation}
 
 [](#)
 Install via your preferred package manager:
@@ -84,7 +87,7 @@ deno add npm:rspress-plugin-third-parties
 
 ***
 
-## 🔌 Plugin Registration
+## 🔌 Plugin Registration \{#plugin-registration}
 
 [](#)
 To auto-inject **Google Analytics** globally across your Rspress documentation, register the plugin in your `rspress.config.ts`:
@@ -109,11 +112,10 @@ export default defineConfig({
 
 ***
 
-## 🧩 Component Reference
+## 🧩 Component Reference \{#component-reference}
 
 [](#)
 ### `<Script />`
-
 
 [Source Code](https://github.com/rstackjs/rspress-plugins/blob/main/packages/rspress-plugin-third-parties/src/components/Script.tsx)
 
@@ -153,7 +155,6 @@ import { Script } from "rspress-plugin-third-parties";
 
 ### `<YouTubeEmbed />`
 
-
 [Source Code](https://github.com/rstackjs/rspress-plugins/blob/main/packages/rspress-plugin-third-parties/src/components/YouTubeEmbed.tsx)
 
 Powered by `lite-youtube-embed` under the hood. Renders an ultra-fast visual facade that defers the heavy YouTube player until play is clicked—keeping your main thread pristine and Lighthouse scores flawless.
@@ -184,7 +185,6 @@ import { YouTubeEmbed } from "rspress-plugin-third-parties";
 ***
 
 ### `<GoogleMapsEmbed />`
-
 
 [Source Code](https://github.com/rstackjs/rspress-plugins/blob/main/packages/rspress-plugin-third-parties/src/components/GoogleMapsEmbed.tsx)
 
@@ -219,7 +219,6 @@ import { GoogleMapsEmbed } from "rspress-plugin-third-parties";
 ***
 
 ### `<TweetEmbed />`
-
 
 [Source Code](https://github.com/rstackjs/rspress-plugins/blob/main/packages/rspress-plugin-third-parties/src/components/TweetEmbed.tsx)
 
@@ -257,7 +256,6 @@ import { TweetEmbed } from "rspress-plugin-third-parties";
 
 ### `<GoogleAnalytics />`
 
-
 [Source Code](https://github.com/rstackjs/rspress-plugins/blob/main/packages/rspress-plugin-third-parties/src/components/GoogleAnalytics/index.tsx)
 
 Explicitly embed Google Analytics 4 (GA4) inside MDX pages or custom layout components.
@@ -280,7 +278,6 @@ import { GoogleAnalytics } from "rspress-plugin-third-parties";
 ***
 
 ### `<GoogleTagManager />`
-
 
 [Source Code](https://github.com/rstackjs/rspress-plugins/blob/main/packages/rspress-plugin-third-parties/src/components/GoogleTagManager.tsx)
 
@@ -312,7 +309,7 @@ import { GoogleTagManager } from "rspress-plugin-third-parties";
 
 ***
 
-## 📊 Event Tracking Utility
+## 📊 Event Tracking Utility \{#event-tracking-utility}
 
 Send custom Google Analytics events dynamically from anywhere in your client-side React code:
 
@@ -333,7 +330,7 @@ function FeedbackButton() {
 
 ***
 
-## 🎯 Script Loading Strategies
+## 🎯 Script Loading Strategies \{#script-loading-strategies}
 
 | Strategy                           | Timing                                                          | Ideal For                                        |
 | :--------------------------------- | :-------------------------------------------------------------- | :----------------------------------------------- |
@@ -343,7 +340,7 @@ function FeedbackButton() {
 
 ***
 
-## 🔬 Under the Hood Mechanics
+## 🔬 Under the Hood Mechanics \{#under-the-hood-mechanics}
 
 ```
                   ┌─────────────────────────────────────────┐
@@ -376,6 +373,6 @@ function FeedbackButton() {
 
 ***
 
-## 📄 License
+## 📄 License \{#license}
 
 [MIT](https://github.com/sanjaiyan-dev/rspress-plugin-third-parties/blob/main/LICENSE) © [Sanjaiyan Parthipan](https://github.com/sanjaiyan-dev)
